@@ -1,3 +1,5 @@
+**MySqliWrapper is a simple ORM made for use with MySql and PHP.**
+
 [1. Managing Connections](https://github.com/nathan-fiscaletti/mysqli-wrapper/wiki/1.-Managing-Connections)
     
 - [a. Creating a new MySqlConnection](https://github.com/nathan-fiscaletti/mysqli-wrapper/wiki/1.-Managing-Connections#creating-a-new-mysqlconnection)
